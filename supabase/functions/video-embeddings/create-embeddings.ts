@@ -1,6 +1,6 @@
 import { createClient } from "jsr:@supabase/supabase-js@2";
 import { openai } from "npm:@ai-sdk/openai";
-import type Mux from "npm:@mux/mux-node";
+import type Mux from "npm:@mux/ts";
 import { embed, generateObject } from "npm:ai";
 import { z } from "npm:zod";
 
