@@ -16,9 +16,9 @@
   },
   "dependencies": {
     "@ai-sdk/openai": "^2.0.32",
-    "@mux/mux-node": "^12.7.0",
     "@mux/mux-player-react": "^3.8.0",
-    "@mux/supabase": "^0.0.21",
+    "@mux/supabase": "^0.0.23",
+    "@mux/ts": "^16.4.0",
     "@supabase/supabase-js": "^2.105.1",
     "@workflow/next": "^4.0.5",
     "ai": "^5.0.45",
