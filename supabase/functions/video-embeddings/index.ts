@@ -5,8 +5,8 @@
 // Setup type definitions for built-in Supabase Runtime APIs
 import "jsr:@supabase/functions-js/edge-runtime.d.ts";
 import { createClient } from "jsr:@supabase/supabase-js@2";
-import Mux from "npm:@mux/mux-node";
-import type { Webhooks } from "npm:@mux/mux-node/resources/webhooks.js";
+import Mux from "npm:@mux/ts";
+import type { Webhooks } from "npm:@mux/ts/resources/webhooks.js";
 import { createEmbeddings } from "./create-embeddings.ts";
 
 type UnwrapWebhookEvent = Webhooks.UnwrapWebhookEvent;

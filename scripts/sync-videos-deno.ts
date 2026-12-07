@@ -1,5 +1,5 @@
 import { createClient } from "jsr:@supabase/supabase-js@2";
-import Mux from "npm:@mux/mux-node";
+import Mux from "npm:@mux/ts";
 import { createEmbeddings } from "../supabase/functions/video-embeddings/create-embeddings.ts";
 
 // Parse CLI arguments
